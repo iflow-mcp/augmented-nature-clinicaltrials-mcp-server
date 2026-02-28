@@ -1,11 +1,10 @@
 {
-  "name": "clinical-trials-server",
+  "name": "@iflow-mcp/augmented-nature-clinicaltrials-mcp-server",
   "version": "0.1.0",
   "description": "A Model Context Protocol server",
-  "private": true,
   "type": "module",
   "bin": {
-    "clinical-trials-server": "./build/index.js"
+    "iflow-mcp_augmented-nature-clinicaltrials-mcp-server": "./build/index.js"
   },
   "files": [
     "build"
